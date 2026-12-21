@@ -664,6 +664,15 @@ require("lazy").setup({
 			vim.g.vim_markdown_auto_insert_bullets = 0
 		end
 	},
+	{
+		'JetBrains/intellij-lsp.nvim',
+		dependencies = { 'mfussenegger/nvim-dap' },
+		opts = {
+			accept_eula = true,
+			region = 'europe',
+			data_sharing = 'none',
+		},
+	},
 })
 
 --[[
