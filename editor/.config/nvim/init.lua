@@ -673,6 +673,7 @@ require("lazy").setup({
 			accept_eula = true,
 			region = 'europe',
 			data_sharing = 'none',
+			inlay_hints = false
 		},
 	},
 })
